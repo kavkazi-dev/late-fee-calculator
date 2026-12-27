@@ -5,6 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Late Invoice Calculator — What Should You Charge? (Free Tool)</title>
 <meta name="description" content="Calculate late fees on an unpaid invoice and generate a professional payment reminder email. Free, instant, no signup.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Late Invoice Calculator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Calculate late fees on an unpaid invoice and generate a professional payment reminder email. Free, runs in your browser, no signup."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "When should I start charging late fees?", "acceptedAnswer": { "@type": "Answer", "text": "After the due date passes and you've sent one friendly reminder. A 7-14 day grace period is standard practice — charging the moment an invoice is a day late reads as aggressive and burns the relationship." } },
+    { "@type": "Question", "name": "Is it legal to charge a late fee?", "acceptedAnswer": { "@type": "Answer", "text": "In most places, yes — provided it was agreed in the contract or invoice terms. Some jurisdictions cap the amount you can charge, so check local law if you're unsure." } },
+    { "@type": "Question", "name": "What's the difference between a late fee and interest?", "acceptedAnswer": { "@type": "Answer", "text": "A late fee is a fixed penalty (e.g. $25, or 1.5% of the invoice). Interest accrues over time (e.g. 1% per month until paid). Both must be disclosed in advance to be enforceable." } },
+    { "@type": "Question", "name": "Should I always enforce the late fee?", "acceptedAnswer": { "@type": "Answer", "text": "Enforcement is what makes your deadlines real. You can waive a fee once as goodwill — say so explicitly — but repeated silent waivers train clients to ignore your invoices." } },
+    { "@type": "Question", "name": "What if the client disputes the invoice?", "acceptedAnswer": { "@type": "Answer", "text": "Pause the fee while you resolve the dispute, and say so in writing. Fees applied to a disputed invoice undermine your position on the parts that aren't disputed." } }
+  ]
+}
+</script>
 <style>
   :root {
     --dark: #0F172A;
@@ -165,8 +189,64 @@
       <a href="https://kavkazi.gumroad.com/l/phmxsz">track every invoice, expense &amp; tax set-aside</a></p>
   </div>
 
+  <div class="card">
+    <h2>How much should you charge for late payment?</h2>
+    <p style="color:var(--muted); font-size:15px;">
+      The most common standard is <strong style="color:var(--light);">1–1.5% per month</strong> on the
+      outstanding amount (roughly 12–18% per year), or a flat fee such as $25 per invoice.
+      Some regions set their own rules — for example, the UK's Late Payment of Commercial Debts
+      Act allows a fixed compensation amount plus Bank of England base rate + 8% on top, and some
+      US states cap interest on late payments. Two rules keep you safe everywhere:
+      <strong style="color:var(--light);">state the fee in your contract and on the invoice before
+      you charge it</strong>, and never charge a fee you didn't disclose up front.
+    </p>
+    <p style="color:var(--muted); font-size:15px; margin-top:12px;">
+      A late fee only works if you actually apply it. If every deadline passes without consequence,
+      clients learn that your invoices are optional. Charge the fee, state it plainly in your
+      reminder email (this tool drafts it for you), and hold the line — or waive it once, explicitly,
+      as a favour. Never bluff.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Frequently asked questions</h2>
+    <h3 style="font-size:15.5px; margin-top:14px; color:var(--white);">When should I start charging late fees?</h3>
+    <p style="color:var(--muted); font-size:14.5px; margin-top:4px;">After the due date passes and you've
+      sent one friendly reminder. A 7–14 day grace period is standard practice — charging the moment
+      an invoice is a day late reads as aggressive and burns the relationship.</p>
+    <h3 style="font-size:15.5px; margin-top:16px; color:var(--white);">Is it legal to charge a late fee?</h3>
+    <p style="color:var(--muted); font-size:14.5px; margin-top:4px;">In most places, yes — provided it was
+      agreed in the contract or invoice terms. Some jurisdictions cap the amount you can charge, so check
+      local law if you're unsure. This calculator is a helper, not legal advice.</p>
+    <h3 style="font-size:15.5px; margin-top:16px; color:var(--white);">What's the difference between a late fee and interest?</h3>
+    <p style="color:var(--muted); font-size:14.5px; margin-top:4px;">A late fee is a fixed penalty
+      (e.g. $25, or 1.5% of the invoice). Interest accrues over time (e.g. 1% per month until paid).
+      Both must be disclosed in advance to be enforceable.</p>
+    <h3 style="font-size:15.5px; margin-top:16px; color:var(--white);">Should I always enforce the fee?</h3>
+    <p style="color:var(--muted); font-size:14.5px; margin-top:4px;">Enforcement is what makes your
+      deadlines real. You can waive a fee once as goodwill — say so explicitly — but repeated silent
+      waivers train clients to ignore your invoices.</p>
+    <h3 style="font-size:15.5px; margin-top:16px; color:var(--white);">What if the client disputes the invoice?</h3>
+    <p style="color:var(--muted); font-size:14.5px; margin-top:4px;">Pause the fee while you resolve the
+      dispute, and say so in writing. Fees applied to a disputed invoice undermine your position on the
+      parts that aren't disputed.</p>
+  </div>
+
+  <div class="card">
+    <h2>About this tool</h2>
+    <p style="color:var(--muted); font-size:14.5px;">
+      Built by <strong style="color:var(--light);">KAVKAZI</strong> — practical tools and templates for
+      freelancers who want to get paid on time. This calculator runs entirely in your browser: nothing
+      you enter is sent anywhere, stored, or tracked. No signup, no cookies, no analytics.
+    </p>
+    <p style="color:var(--muted); font-size:14.5px; margin-top:10px;">
+      Questions or feedback? <a href="mailto:kavkazi.aban@gmail.com" style="color:var(--accent);">kavkazi.aban@gmail.com</a>
+    </p>
+  </div>
+
   <footer>
-    Free tool by KAVKAZI · Late fees must be agreed in your contract and comply with local law — this calculator is a helper, not legal advice.
+    Free tool by KAVKAZI · Late fees must be agreed in your contract and comply with local law — this calculator is a helper, not legal advice.<br>
+    <a href="privacy.html">Privacy policy</a> · <a href="mailto:kavkazi.aban@gmail.com">Contact</a>
   </footer>
 </div>
 
